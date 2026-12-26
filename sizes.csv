@@ -1,0 +1,22 @@
+what,value,unit,where it comes from,file
+height of the person,1.8,m,chosen,fly/fly.js
+closest the middle of the person comes to a wall,0.99,m,chosen: 0.55 of the height,fly/fly.js
+slowest full speed beside a wall,0.9,m/s,chosen,fly/fly.js
+fastest full speed in open air,70,m/s,chosen: before Shift or the wheel,fly/fly.js
+full speed between the two,0.35 + 1.15 for each metre to the nearest wall,m/s,chosen,fly/fly.js
+speed with Shift held,2.6,times,chosen,fly/fly.js
+speed set with the mouse wheel,0.25 to 4,times,chosen,fly/fly.js
+camera behind the person,2.1 to 7.5,m,chosen: closer beside a wall and closer still when a wall is in its way,fly/fly.js
+nearest thing the camera draws,0.04 to 1.2,m,chosen: 0.04 plus 0.02 for each metre to the nearest wall,fly/fly.js
+push of the wind on the person,0.1,of the wind speed,chosen: less within 30 m of a wall,fly/fly.js
+lowest flight above the sea,2.6,m,chosen: 0.8 plus the height,fly/flyhere.js
+furthest from the foot of the tower at sea level,520,m,chosen,fly/flyhere.js
+wind at the person's height,(height / 150) to the power 0.12,of the wind at 150 m,assumed: below 5 m the same as at 5 m,fly/flyhere.js
+wall of the tower: radius at the foot,5.1,m,the turbine's published 5.0 plus 0.1,fly/flyhere.js
+wall of the tower: radius at the top,3.35,m,the turbine's published 3.25 plus 0.1,fly/flyhere.js
+wall of a blade: radius at six places from root to tip,2.7 2.6 1.9 1.2 0.8 0.4,m,chosen to enclose the drawn blade,fly/flyhere.js
+wall of the hub: radius of a ball,4.6,m,chosen; not there when the machine is cut open,fly/flyhere.js
+wall of the machine house,a box,,from the middles of its own cover parts; not there when the machine is cut open,fly/flyhere.js
+look straight ahead for a part,every 0.2,s,chosen: within 25 m of a wall or when the machine is cut open,fly/flyhere.js
+length of a blade,117,m,published: IEA 15 MW reference turbine,the turbine
+hub above the sea,150,m,published: IEA 15 MW reference turbine,the turbine
